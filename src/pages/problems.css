@@ -1,0 +1,149 @@
+.problems-page {
+  padding: 40px;
+  color: white;
+}
+
+.problems-page h2 {
+  margin-bottom: 20px;
+}
+
+.problems-page select {
+  padding: 8px;
+  margin-bottom: 30px;
+}
+
+.problems-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.problem-card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.problem-card:hover {
+  transform: translateY(-5px);
+  background: #334155;
+}
+
+.problem-card span {
+  background: #6366f1;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.filters select {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  background: #1e293b;
+  color: white;
+}
+
+.problem-card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.problem-card:hover {
+  transform: translateY(-5px);
+  background: #334155;
+}
+
+.problem-card span {
+  background: #6366f1;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.problems-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.problem-card {
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  padding: 18px;
+  min-height: 180px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.problem-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(56,189,248,0.15);
+}
+
+.problem-card h3 {
+  font-size: 1.05rem;
+  color: #e5e7eb;
+  margin-bottom: 8px;
+}
+
+/* Difficulty badge */
+.difficulty {
+  width: fit-content;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  border-radius: 20px;
+  margin-bottom: 6px;
+}
+
+.difficulty.easy {
+  background: rgba(34,197,94,0.15);
+  color: #22c55e;
+}
+
+.difficulty.medium {
+  background: rgba(234,179,8,0.15);
+  color: #eab308;
+}
+
+.difficulty.hard {
+  background: rgba(239,68,68,0.15);
+  color: #ef4444;
+}
+
+.tag {
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
+
+/* Solve button */
+.solve-btn {
+  margin-top: 10px;
+  text-decoration: none;
+  color: #38bdf8;
+  font-weight: 500;
+  align-self: flex-start;
+}
+
+.solve-btn:hover {
+  text-decoration: underline;
+}

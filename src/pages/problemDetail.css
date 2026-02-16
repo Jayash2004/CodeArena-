@@ -1,0 +1,51 @@
+.problem-detail {
+  padding: 40px;
+  color: white;
+}
+
+.problem-desc {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.editor-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.editor-section select {
+  width: 150px;
+  margin-bottom: 10px;
+  padding: 5px;
+}
+
+.editor-section textarea {
+  min-height: 200px;
+  background: #0f172a;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 10px;
+  font-family: monospace;
+}
+
+.editor-section button {
+  width: 120px;
+  padding: 10px;
+  border: none;
+  background: #6366f1;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.output {
+  background: #1e293b;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 10px;
+  white-space: pre-wrap;
+}
